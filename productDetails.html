@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Artisan Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/productDetails.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<button id="scrollTopBtn" title="Go to top">
+  ↑
+</button>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="Artisan Bakery Logo" class="logo-img">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="dark-mode-toggle">
+              <i class="fas fa-sun" id="sun-icon"></i> <!-- فقط أيقونة الشمس هنا -->
+              <i class="fas fa-moon" id="moon-icon" style="display:none;"></i> <!-- إخفاء أيقونة القمر في البداية -->
+            </button>
+
+    </header>
+    </header>
+
+
+<!-- Product Details Page -->
+<section class="product-details">
+    <div class="product-image">
+        <img id="product-image" src="" alt="Product Image">
+    </div>
+    <div class="product-info">
+        <h2 id="product-name">Product Name</h2>
+        <p id="product-description">Product Description</p>
+        <h3>Ingredients:</h3>
+        <ul id="product-ingredients">
+            <!-- Ingredients will be populated here -->
+        </ul>
+        <p><strong>Price: $5.99</strong></p>
+        <a href="cart.html" class="cta-button">Add to Cart</a>
+        <a href="menu.html" class="back-to-menu">Back to Menu</a>
+    </div>
+</section>
+
+    <footer class="footer">
+  <div class="footer-container">
+
+    <!-- العمود الأول -->
+    <div class="footer-col">
+      <h3>BAKERY</h3>
+      <p>
+        Handcrafted with love since 2024. Your daily dose of fresh
+        happiness, baked from scratch with the finest ingredients to
+        brighten every moment.
+      </p>
+    </div>
+
+    <!-- العمود الثاني -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Visit Us</a></li>
+      </ul>
+    </div>
+
+    <!-- العمود الثالث -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>123 Bakery Street, Food City</p>
+      <p>info@bakery.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2024 Bakery Co. All Rights Reserved
+  </div>
+</footer>
+
+    <!-- JavaScript Link -->
+    <script src="js/main.js"></script>
+    <script src="js/productDetails.js"></script>
+</body>
+</html>
